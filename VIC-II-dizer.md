@@ -1,5 +1,6 @@
 # VIC-II-dizer
 The VIC-II-dizer is a small modification board for the C64 home computer. It can be easily installed by putting it between the VIC-II and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the RGBtoHDMI for a start), you get pixel-perfect HDMI out. 
+
 ![image](https://user-images.githubusercontent.com/10912724/230587986-72ddf378-52f6-41bf-8db1-cbdefe570ede.png)
 
 ## Theory of operation
