@@ -1,0 +1,1 @@
+The VIC-II-dizer is a modification board for the C64 home computer.
