@@ -1,5 +1,5 @@
 # VIC-II-dizer
-The VIC-II-dizer is a small modification board for the C64 home computer. It can be easily (without soldering) installed by putting it between the VIC-II and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the RGBtoHDMI for a start), you get pixel-perfect HDMI. 
+The VIC-II-dizer is a small modification board for the C64 home computer. It can be easily (without soldering) installed by putting it between the VIC-II and its socket and connecting the output to the existing RF jack. Using a compatible upscaler (the RGBtoHDMI for example), you get pixel-perfect HDMI. 
 
 ![screenshot](https://user-images.githubusercontent.com/10912724/231165475-6356482d-f97f-48d3-b00f-6e03f0fae6d6.jpg)
 
@@ -12,7 +12,7 @@ The mod kit contains the FPGA board and a cable to wire it to the RF output jack
 ![modkit](https://user-images.githubusercontent.com/10912724/230657831-5d7f3331-db95-483d-914a-78ca8bb88fc2.jpg)
 
 ## Installation
-To install the mod inside the C64, you need no soldering equipment. Only some basic tools to open the C64 and to cut a single wire. I explain the installation on an original C64 without any previous mods. If your machine already has other modifications as well, you need to use you own judgement here.
+To install the mod inside the C64, you need no soldering equipment. Only some basic tools to open the C64 and to cut a single wire. I explain the installation on an original C64 without any previous mods. If your machine already has other modifications as well, you need to use your own judgement here.
 
 * Remove the VIC-II chip from its socket. You can either use a dedicated chip-puller or a flat-head screwdriver. Be gentle with the chip and avoid bending any pins. 
 ![install1](https://user-images.githubusercontent.com/10912724/231166179-0d951c73-d0df-44f4-ae53-dcde3e7bc61d.jpg)
@@ -32,11 +32,11 @@ need a slightly different mounting style (see below).
 ![clips](https://user-images.githubusercontent.com/10912724/231167089-3a5c4bb7-1048-45ef-b04b-52dac880a309.jpg)
 
 * Feed the cable through one of the holes in the lid of the RF can and close the can. Attach the cable connector to the mod board. Make sure the polarity matches the designators (LUM or GND on the board).
-![complete](https://user-images.githubusercontent.com/10912724/231168466-8644a7c6-ddb8-453a-98b0-ef8107724153.jpg)
+![complete](https://user-images.githubusercontent.com/10912724/231173602-7dc2c921-3e38-4c36-a0f4-267d9b607d1d.jpg)
 
 ### Alternative mounting of the "lum" wire
 For the smaller RF can, remove the insulation from one of the clips (on the "lum" wire) and attach it to the part of the wire that is still connected to the RF output contact. Use some tape or other plastic to insulate the clip from other metal parts. If the clip does still not fit, you can cut away the plastic handle of the switch underneath.
-![tightclips](https://user-images.githubusercontent.com/10912724/231169628-2a072e76-8e5f-4853-95b4-e9b72cc0270e.jpg)
+![tightclips](https://user-images.githubusercontent.com/10912724/231173672-568d92e7-cb57-4b01-9cda-1a029f0cd66c.jpg)
 
 ## Wiring up the RGBtoHDMI
 To further connect the RF output port to the RGBtoHDMI, you need the adapter cable that converts RCA to 6-pin female IDC necessary for the RGBtoHDMI analog input. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
