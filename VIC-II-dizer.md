@@ -6,10 +6,37 @@ The VIC-II-dizer is a small modification board for the C64 home computer. It can
 ## Compatibility
 Starting with revision 2 of the board, the FPGA can auto-detect all variants of the VIC-II with the exception of the very early and rare 6567R56A. For this specific chip, a dedicated firmware needs to be flashed onto the mod board. Otherwise it should work out of the box, even for some exotic 50Hz NTSC variants.
 
-## Installation
+## Mod kit contents
 The mod kit contains the FPGA board and a cable to wire it to the RF output jack. 
 
 ![modkit](https://user-images.githubusercontent.com/10912724/230657831-5d7f3331-db95-483d-914a-78ca8bb88fc2.jpg)
+
+## Installation
+To install the mod inside the C64, you need no soldering equipment. Only some basic tools to open the C64 and to cut a single wire. I explain the installation on an original C64 without any previous mods. If your machine already has other modifications as well, you need to use you own judgement here.
+
+* Remove the VIC-II chip from its socket. You can either use a dedicated chip-puller or a flat-head screwdriver. Be gentle with the chip and avoid bending any pins. 
+![install1](https://user-images.githubusercontent.com/10912724/231166179-0d951c73-d0df-44f4-ae53-dcde3e7bc61d.jpg)
+
+* Put the mod board into the socket. Make sure to get the orientation correct. The notch on the board should match the notch on the socket.
+Insert carefully without bending any pins.
+![install2](https://user-images.githubusercontent.com/10912724/231166582-bf70f9e4-3ea6-496b-aa5d-eede6b10efb8.jpg)
+
+* Put the VIC-II on top of the mod board. Again be careful to bend no pins.
+![install3](https://user-images.githubusercontent.com/10912724/231166844-18c9bcca-6ca3-4a42-9537-1b5d4c2376bb.jpg)
+
+* Open the metal RF can and cut the single wire that runs to the RF output jack close at the bottom. 
+Use the aligator clips to connect the provided cable (see image).
+One clip needs to attach to the inner contact of the RF output jack (call this wire "lum"). The other clip can be attached to the 
+metal casing of the box-shaped component (call this wire "gnd"). If you have a smaller sized RF can (as in many C64C models), you
+need a slightly different mounting style (see below).
+![clips](https://user-images.githubusercontent.com/10912724/231167089-3a5c4bb7-1048-45ef-b04b-52dac880a309.jpg)
+
+* Feed the cable through one of the holes in the lid of the RF can and close the can. Attach the cable connector to the mod board. Make sure the polarity matches the designators (LUM or GND on the board).
+![complete](https://user-images.githubusercontent.com/10912724/231168466-8644a7c6-ddb8-453a-98b0-ef8107724153.jpg)
+
+### Alternative mounting of the "lum" wire
+For the smaller RF can, remove the insulation from one of the clips (on the "lum" wire) and attach it to the part of the wire that is still connected to the RF output contact. Use some tape or other plastic to insulate the clip from other metal parts. If the clip does still not fit, you can cut away the plastic handle of the switch underneath.
+![tightclips](https://user-images.githubusercontent.com/10912724/231169628-2a072e76-8e5f-4853-95b4-e9b72cc0270e.jpg)
 
 ## Wiring up the RGBtoHDMI
 To further connect the RF output port to the RGBtoHDMI, you need the adapter cable that converts RCA to 6-pin female IDC necessary for the RGBtoHDMI analog input. Note that pre-existing RCA adapter cables will not work, as this new one has the input signal connected to both the G and the SYNC pins. This is needed to allow the RGBtoHDMI to distinguish between 4 luma levels. In contrast it is perfectly OK to use this new cable for other mono computers, as there the SYNC input is ignored anyway.
