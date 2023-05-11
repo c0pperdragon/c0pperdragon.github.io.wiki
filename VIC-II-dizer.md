@@ -6,6 +6,8 @@ The VIC-II-dizer is a small modification board for the C64 home computer. It can
 ## Compatibility
 Starting with revision 2 of the board, the FPGA can auto-detect all variants of the VIC-II with the exception of the very early and rare 6567R56A. For this specific chip, a dedicated firmware needs to be flashed onto the mod board. Otherwise it should work out of the box, even for some exotic 50Hz NTSC variants.
 
+The board directly fits all C64 main board revisions with the exception of ASSY 250407. In this case you may need to add an additional IC socket to clear the trim potentiometer directly next to the VIC-II socket.
+
 ## Mod kit contents
 The mod kit contains the FPGA board and a cable to wire it to the RF output jack. 
 
