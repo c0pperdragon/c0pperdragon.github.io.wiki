@@ -15,7 +15,7 @@ The mod kit contains the FPGA board and a cable to wire it to the RF output jack
 ![modkit](https://user-images.githubusercontent.com/10912724/230657831-5d7f3331-db95-483d-914a-78ca8bb88fc2.jpg)
 
 ## Buy ready-made kits
-You can check my [Tindie store](https://www.tindie.com/stores/c0pperdragon/) for availability of boards and accesories. 
+You can check my [Tindie store](https://www.tindie.com/stores/c0pperdragon/) for availability of boards and accessories. 
 
 There are also other people building and selling RGBtoHDMI related parts, that may have some VIC-II-dizer boards
 in stock as well. Have a look at the [distributor list](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale).
