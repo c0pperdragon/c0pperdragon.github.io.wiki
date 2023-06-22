@@ -1,1 +1,1 @@
-This WIKI is intended for proving public documention for otherwise non-disclosed projects.
+This documentaiton page has been moved to https://github.com/c0pperdragon/LumaCode/wiki/Home
